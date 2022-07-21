@@ -1,0 +1,1 @@
+DAC writes vtk files of the divide, the rivers, the landscape and finer-scale landscape. Paraview is a handy tool to visualise them. 
