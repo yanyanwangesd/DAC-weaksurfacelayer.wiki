@@ -1,0 +1,1 @@
+Model geometry and parameters are set in the init.dac file. Use a text edit tool to open and make changes of this file, save your changes.
