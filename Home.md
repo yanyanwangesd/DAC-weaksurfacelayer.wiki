@@ -1,3 +1,5 @@
 Welcome to the DAC-weaksurfacelayer wiki!
 
-The wiki pages includes parameter settings, results visualization in Paraview, data post-processions, and etc. 
+The basics are presented in the DAC main branch wiki [here](https://github.com/yanyanwangesd/DAC_versions/wiki);
+
+Specials of this branch will be documented soon. 
